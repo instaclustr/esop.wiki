@@ -1,6 +1,8 @@
 Welcome to the cassandra-backup wiki!
 
-Here is the usage description, functionality description and procedures to handle the cassandra-backup.
+Find the usage description for the utility below.
+
+Subsequent pages describe: functionality description and procedures to handle cassandra-backup using this utility.
 
 This will help you not only to use the solution but also to build procedures for backup, recovery and cleanup.
 
