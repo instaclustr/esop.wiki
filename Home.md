@@ -1,6 +1,6 @@
 Welcome to the cassandra-backup wiki!
 
-The documentation will help you not only to use the solution but also to build procedures for backup, recovery and cleanup.
+The documentation will help you to use the solution and to build procedures for backup, recovery and cleanup. 
 
 Find the usage description for the utility below.
 
